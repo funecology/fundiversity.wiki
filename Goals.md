@@ -1,3 +1,4 @@
 - provide one function per indice
 - do not perform transformation on input data without any explicit action from the user
 - return `data.frame`s whenever possible
+- work on data with individuals as rows and characteristics as columns or distance matrices between individuals
