@@ -1,4 +1,5 @@
-- provide one function per index do not perform transformation on input data without any explicit action from the user
+- provide one function per index 
+- do not perform transformation on input data without any explicit action from the user
 - return `data.frame`s whenever possible
 - work on data with individuals as rows and characteristics as columns or distance matrices between individuals
 - Focus on FRic, FDiv, and Rao's Quadratic Entropy
