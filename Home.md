@@ -4,7 +4,7 @@ Welcome to the fundiv wiki!
 
 Level           | Index                                 | `fundiversity` function name | Equivalent functions
 ----------------|---------------------------------------|------------------------------|-----------------------
-alpha-diversity | Functional Richness (FRic)            | `fd_fric()`                  | `BAT::alpha()` [tree], `BAT::hull.alpha()`, `FD::dbFD()`, `entropart::PDFD()` [tree], `mFD::alpha.fd.multidim()` [with `ind_vect = "fric"`], `TPD::REND()`
+alpha-diversity | Functional Richness (FRic)            | `fd_fric()`                  | `BAT::alpha()` [tree], `BAT::hull.alpha()`, `FD::dbFD()`, `entropart::PDFD()` [tree], `mFD::alpha.fd.multidim()` [with `ind_vect = "fric"`], `TPD::REND()`, `vegan::treedive()` [tree]
 alpha-diversity | Functional Divergence (FDiv)          | `fd_fdiv()`                  | `FD::dbFD()`,  `mFD::alpha.fd.multidim()` [with `ind_vect = "fdiv"`], `TPD::REND()`
 alpha-diversity | Functional Evenness (FEve)            | `fd_feve()`                  | `FD::dbFD()`,  `mFD::alpha.fd.multidim()` [with `ind_vect = "feve"`], `TPD::REND()`
 alpha-diversity | Functional Dispersion(FDis)           | `fd_fdis()`                  | `BAT::dispersion()`, `FD::fdisp()`,   `mFD::alpha.fd.multidim()` [with `ind_vect = "fdis"`]
